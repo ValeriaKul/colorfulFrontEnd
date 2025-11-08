@@ -1,0 +1,68 @@
+@use "../../styles/style/variables" as *;
+.button {
+  background: $color-btn;
+  color: $color-btn-txt;
+  font-family: $font-main;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  z-index: 10;
+}
+
+#big {
+  font-size: 20px;
+  -webkit-box-shadow: 0px 5px 10px -1px rgba(255, 9, 9, 0.58);
+  -moz-box-shadow: 0px 5px 10px -1px rgba(255, 9, 9, 0.58);
+  box-shadow: 0px 5px 10px -1px rgba(255, 9, 9, 0.58);
+}
+
+#normal {
+  font-size: 14px;
+}
+
+.button {
+  position: relative;
+  display: inline-block;
+  background: $color-btn;
+  color: $color-btn-txt;
+  font-family: $font-main;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  z-index: 1;
+  overflow: hidden;
+  background: $color-btn;
+  transition: 
+    transform 0.2s ease, 
+    box-shadow 0.2s ease, 
+    filter 0.2s ease;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: 0;
+    width: 100%; height: 3px;
+    background: rgba(255, 255, 255, 0.4);
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    filter: brightness(1.1);
+
+    &::after {
+      transform: translateX(0);
+    }
+  }
+
+  &:active {
+    transform: scale(0.97);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+}

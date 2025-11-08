@@ -1,0 +1,30 @@
+@use "../../styles/style/variables" as *;
+
+.container-main_info {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.static_ball {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+#red{
+    background-color: $color-red;
+}
+
+#blue{
+    background-color: $color-blue;
+}
+
+#yellow {
+    background-color: $color-yellow;
+}
+
+.static_info {
+    color: rgb(61, 60, 60);
+    font-size: 16px;
+}

@@ -1,0 +1,28 @@
+@use "../../styles/style/variables" as *;
+.link__component {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    align-content: center;
+    gap: 15px;
+}
+
+.link__component svg {
+    font-size: 22px;
+}
+
+.burger-link__icon--red{
+    color: $color-red
+}
+
+.burger-link__icon--blue{
+    color: $color-blue
+}
+.burger-link__icon--yellow{
+    color: $color-yellow
+}
+
+.burger-lik__text {
+    font-family: "Montserrat bold";
+    font-size: 14px;
+}

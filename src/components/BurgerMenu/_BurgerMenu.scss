@@ -1,0 +1,92 @@
+@use "../../styles/style/variables" as *;
+.burger-menu__container {
+  display: none;
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.burger-menu__slide {
+  width: 320px;
+  height: 100vh;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 1010;
+  background: $color-background;
+  padding: 5px;
+}
+.burger-menu__logo-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-bottom: 1px solid $color-header-border-bottom;
+}
+.burger-menu__entrance {
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid $color-header-border-bottom;
+}
+
+.burger-menu__menu {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0 20px 30px;
+  gap: 20px;
+  border-bottom: 1px solid $color-header-border-bottom;
+}
+.menu-link {
+  border: none;
+  background: none;
+  border-radius: 25px;
+  cursor: pointer;
+  padding: 5px 10px;
+  width: 250px;
+}
+
+.menu-link:hover {
+  background-color: $color-background-icon-hover;
+}
+
+.layout {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  background: $color-layout;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  z-index: 1005;
+}
+
+.burger-menu__logo--cross {
+  border: none;
+  background: none;
+  border-radius: 50%;
+  cursor: pointer;
+  height: 30px;
+  width: 30px;
+}
+.burger-menu__logo--cross:hover {
+  background: $color-background-icon-hover;
+}
+.layout.active {
+  display: block;
+}
+
+.burger-menu__container.active {
+  display: block;
+}
+
+.burger-menu__slide {
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+}
+.burger-menu__slide.active {
+  transform: translateX(0);
+}

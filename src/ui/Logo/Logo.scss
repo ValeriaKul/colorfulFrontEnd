@@ -1,0 +1,35 @@
+@use "../../styles/style/variables" as *;
+
+.logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  position: relative;
+}
+
+.palette-icon {
+  color: $color-pallete;
+  font-size: 36px;
+}
+
+.brackets {
+  color: red;
+  font-size: 16px;
+  position: absolute;
+  left: 25px;
+}
+
+.logo__img {
+  // padding: 10px 0;
+}
+
+.logo p {
+  background: $color-logo;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  font-family: "Montserrat bold";
+  font-size: 20px;
+  letter-spacing: -0.4px;
+}

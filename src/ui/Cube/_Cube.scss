@@ -1,0 +1,61 @@
+#left.scene {
+  left: 60px;
+  top: 120px;
+  perspective: 600px;
+  position: absolute;
+  z-index: 0;
+}
+
+#right.scene {
+  right: 60px;
+  bottom: 120px;
+  perspective: 600px;
+  position: absolute;
+  z-index: 0;
+}
+
+.cube {
+  width: 1.5cm;
+  height: 1.5cm;
+  position: relative;
+  transform-style: preserve-3d;
+  transform: rotateX(-30deg) rotateY(45deg);
+  animation: bounce 1s infinite ease-in-out alternate;
+}
+
+.cube .face {
+  position: absolute;
+  width: 1.5cm;
+  height: 1.5cm;
+  background: #ffeb3b;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 0.2cm 0.5cm rgba(0, 0, 0, 0.3);
+  backface-visibility: hidden;
+}
+
+.cube .front {
+  transform: translateZ(0.75cm);
+}
+.cube .back {
+  transform: translateZ(-0.75cm) rotateY(180deg);
+}
+.cube .right {
+  transform: rotateY(90deg) translateZ(0.75cm);
+}
+.cube .left {
+  transform: rotateY(-90deg) translateZ(0.75cm);
+}
+.cube .top {
+  transform: rotateX(90deg) translateZ(0.75cm);
+  background: #ffee58;
+}
+.cube .bottom {
+  transform: rotateX(-90deg) translateZ(0.75cm);
+  background: #fdd835;
+}
+
+@keyframes bounce {
+  to {
+    transform: translateY(-20px) rotateX(-30deg) rotateY(45deg);
+  }
+}

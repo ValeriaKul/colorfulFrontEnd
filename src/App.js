@@ -1,23 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
+import Header from "../src/components/Header/Header";
+import BurgerMenu from "./components/BurgerMenu/BurgerMenu";
+import CoursesPage from "./pages/Curses/CoursesPage";
+import LiveEditorPage from "./pages/LiveEditorPage/LiveEditorPage";
+import MainPage from "./pages/MainPage/MainPage";
+import WhyUsPage from "./pages/WhyUsPage/WhyUsPage";
+import { ModalProvider } from "./contexts/ModalContext";
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <ModalProvider>
+        <Header />
+        <BurgerMenu />
+        <MainPage />
+        <WhyUsPage />
+        <CoursesPage />
+        <LiveEditorPage />
+      </ModalProvider>
     </div>
   );
 }

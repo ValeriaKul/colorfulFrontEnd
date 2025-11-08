@@ -1,0 +1,68 @@
+@use "../../styles/style/variables" as *;
+@use "../../styles/style/mixins" as mix;
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid $color-header-border-bottom;
+  height: 50px;
+  padding: 0px 24px;
+  position: fixed;
+  top: 0px;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.6);
+  width: 100%;
+  border-radius: 0 0px 10px 10px;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+.navigation {
+  display: none;
+  gap: 10px;
+}
+.header__nav {
+  display: flex;
+  gap: 10px;
+}
+.link {
+  padding: 5px 10px;
+  color: $color-link;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 8px 8px 0 0;
+
+  &.active {
+    color: $color-link-active;
+    @include mix.pop-hover($color-link-active);
+  }
+
+  &:not(.active) {
+    @include mix.pop-hover();
+  }
+}
+
+.burger-menu__logo {
+  padding: 8px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: none;
+}
+.burger-menu__logo:hover {
+  background: rgba(197, 196, 196, 0.4);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .navigation {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .burger-menu__logo {
+    display: none;
+  }
+}

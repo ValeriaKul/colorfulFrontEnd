@@ -1,0 +1,14 @@
+@use "./variables" as *;
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body, button {
+  font-family: $font-main;
+}
+
+

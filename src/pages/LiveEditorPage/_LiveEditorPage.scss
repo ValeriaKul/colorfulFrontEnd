@@ -1,0 +1,18 @@
+.liveeditor__container {
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: fit-content;
+  gap: 20px;
+}
+
+.liveeditor {
+  width: 100%;
+}
+
+@media (min-width: 1000px) {
+  .liveeditor__container {
+    display: flex;
+  }
+}

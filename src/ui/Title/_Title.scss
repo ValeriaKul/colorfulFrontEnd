@@ -1,0 +1,19 @@
+@use "../../styles/style/variables" as *;
+
+.title__highlight {
+    color: $color-title;
+}
+
+.title__highlight--yellow {
+    color: $color-yellow;
+}
+
+.title__highlight--blue {
+    color: $color-blue;
+}
+
+.title__text {
+    padding: 20px 0;
+    font-size: 20px;
+     text-align: center;
+}

@@ -1,0 +1,9 @@
+.burger__logo {
+  font-size: 24px;
+}
+
+@media (min-width: 768px) {
+  .burger__logo {
+    display: none;
+  }
+}

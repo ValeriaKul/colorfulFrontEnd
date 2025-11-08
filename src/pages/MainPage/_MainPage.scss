@@ -1,0 +1,68 @@
+@use "../../styles/style/variables" as *;
+
+.section-pre {
+  min-height: 100vh;
+  background: $color-main-layout;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.section-pre__container {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  align-content: center;
+}
+
+.section-pre__text {
+  text-align: center;
+  font-size: 22px;
+  z-index: 2;
+  height: 30vh;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.intro {
+  padding: 10px 15px;
+  border: 1px solid grey;
+  border-radius: 25px;
+  background: rgb(223, 222, 222);
+  z-index: 10;
+}
+.stars {
+  color: rgb(255, 0, 0);
+}
+.stars__text {
+  color: rgb(99, 99, 99);
+}
+.section-pre__title {
+  color: dark;
+}
+.red {
+  color: rgb(224, 16, 50);
+}
+.blue {
+  color: blue;
+}
+.greet {
+  color: grey;
+  font-size: 18px;
+}
+
+@media (max-height: 375px) {
+  .section-pre__text {
+    height: 25vh;
+  }
+  .section-pre__container{
+    gap: 15px;
+  }
+  .additional-info {
+    display: flex;
+    gap: 15px;
+  }
+}

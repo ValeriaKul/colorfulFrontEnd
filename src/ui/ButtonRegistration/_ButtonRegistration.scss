@@ -1,0 +1,30 @@
+@use "../../styles/style/variables" as *;
+
+.button-entrance {
+    width: 80%;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 25px;
+}
+
+.button-entrance.button--sign-in {
+    border: 1px solid $color-blue;
+    background: $color-blue;
+    color: white;
+}
+
+.button-entrance.button--registr {
+    border: 1px solid $color-red;
+    background: white;
+    color: $color-red;
+}
+
+.button-entrance.button--sign-in:hover {
+    color: $color-blue;
+    background: white;
+}
+
+.button-entrance.button--registr:hover {
+    background: $color-red;
+    color: white;
+}
